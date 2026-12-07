@@ -13,7 +13,7 @@ Install the required build tools and DKMS, clone the `rtl8821CU` repository, and
 ```bash
 sudo apt update
 sudo apt install -y build-essential git dkms
-git clone [https://github.com/brektrou/rtl8821CU.git](https://github.com/brektrou/rtl8821CU.git)
+git clone https://github.com/brektrou/rtl8821CU.git
 cd rtl8821CU
 chmod +x dkms-install.sh
 sudo ./dkms-install.sh
@@ -48,7 +48,7 @@ sudo reboot
 Clone the driver repository, compile it, and reboot to load the module:
 
 ```bash
-git clone [https://github.com/brektrou/rtl8821CU.git](https://github.com/brektrou/rtl8821CU.git)
+git clone https://github.com/brektrou/rtl8821CU.git
 cd rtl8821CU
 make
 sudo make install
